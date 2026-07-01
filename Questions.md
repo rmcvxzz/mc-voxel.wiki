@@ -10,16 +10,13 @@ Just click "Host server".
 Click "Join Server" and type the server IP. I haven't made port forwarding possible yet, so it's only possible on one computer as far as i know.
 
 ## "Will there be android support?"
-I guess?
+No.
 
 ## "Does the discord rpc work?"
 Yes.
 
-## "Is multiplayer supported on android?"
-Im not really sure if thats possible but hey, you can contribute if ya want!
-
 ## "So... what is the `lang` folder used for?"
-It's currently just a placeholder, but it's meant to be the place where the localization lives.
+It's the place where the localization lives. Only 3 languages are supported though.
 
 ## "What game modes are there?"
 Currently, its only creative mode but i plan to add survival.
